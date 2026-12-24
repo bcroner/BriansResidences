@@ -101,7 +101,7 @@ The room figures come from six [Craigslist](https://orangecounty.craigslist.org/
 
 **Why $1,100 [proposed]:** it is near the bottom of the room ads and 41% of a studio's rent, saving a resident about $18,600 a year against a studio.
 
-**Work out your own full cost before going lower.** The $595 leaves out the host's mortgage, property tax, association dues and time. A room that uses 15% of a home with $5,000 of monthly housing cost adds $750, for a full cost near $1,410 with empty months counted. In that case even $1,100 is below full cost. See section 2 of [SPEC.md](SPEC.md) for why that can matter legally.
+**Work out your own full cost before going lower,** with `python3 tools/host.py --home-cost 5000 --share 0.15` and your own numbers. The $595 leaves out the host's mortgage, property tax, association dues and time. A room that uses 15% of a home with $5,000 of monthly housing cost adds $750, for a full cost near $1,410 with empty months counted. In that case even $1,100 is below full cost. See section 2 of [SPEC.md](SPEC.md) for why that can matter legally.
 
 **Rent increases.** Irvine has no rent control of its own. California's cap is [8.7% in Orange County](https://www.fastevictionservice.com/blog/ab-1482-rent-caps-have-changed-what-california-landlords-need-to-know-for-2026-27/) through July 2027. Sharing a kitchen with the owner [does not by itself exempt a room from the cap](https://buildmylease.com/blog/california-ab-1482-explained/), so follow it unless the attorney says otherwise.
 
@@ -116,7 +116,7 @@ The room figures come from six [Craigslist](https://orangecounty.craigslist.org/
 
 ## 6. The agreement
 
-Have a local attorney review it. It should cover:
+A draft, with the listing, selection and move-in forms, is in the [host kit](host-kit/README.md). A local attorney must review it before use. It covers:
 
 - Names, room, start date, length, rent, due date, and what the rent includes
 - Deposit: amount, where it is kept, how and when it comes back
@@ -169,7 +169,7 @@ The simple process also requires that the host **kept the right to enter the roo
 
 1. **Is $1,100 the right rent?** What does the home cost each month in mortgage, tax and dues?
 2. **Which village and association?** Their rules can end the project before the city's do.
-3. **How is rent paid?** If NOMGR, should residents also be able to pay in ordinary ways? This draft assumes ordinary dollars.
+3. **Offer NOMGR as a way to pay?** It can be one choice, but California requires [another that is neither cash nor electronic](https://law.justia.com/codes/california/code-civ/division-3/part-4/title-5/chapter-2/section-1947-3/), such as a check.
 4. **Furnished or unfurnished?** Unfurnished saves about $2,088 upfront.
 5. **Is there a real room to use** as the first test?
 
