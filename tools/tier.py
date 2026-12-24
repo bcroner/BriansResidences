@@ -5,7 +5,7 @@
 python3 tools/tier.py          print the report; exit code 1 if a check fails
 python3 tools/tier.py --draw   also write docs/img/room.svg
 """
-import json, os, sys
+import json, os, statistics, sys
 from collections import deque
 
 ROOT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..")
@@ -118,10 +118,14 @@ def main():
     print(f"  {'Total':52s}{total:9,.2f}")
     cr = cost_rent(d)
     print(f"\nRENT\n  cost rent {cr:,.2f}; needs income {cr/d['income_share']*12:,.0f} a year")
-    for c, rent in d["rents_q3_2026"].items():
+    loc = d["local"]; ads = loc["ads"]
+    rows = {"proposed": loc["proposed_rent"], "median ad": statistics.median(ads)}
+    print(f"  {d['city']}: {len(ads)} ads, {min(ads):,} to {max(ads):,}; median studio apartment {loc['studio']:,}")
+    fail |= loc["proposed_rent"] < cr
+    for c, rent in {**{f"{d['city']}, {k}": v for k, v in rows.items()}, **d["rents_q3_2026"]}.items():
         if c[0] == "_": continue
         left, pay = result(d, rent)
-        print(f"  {c:24s} average {rent:5,d}  left {left:8,.2f}/month  payback {pay:5.1f} months  30% income {rent/d['income_share']*12:8,.0f}")
+        print(f"  {c:24s} rent {rent:7,.0f}  left {left:8,.2f}/month  payback {pay:5.1f} months  30% income {rent/d['income_share']*12:8,.0f}")
     print("\nROOM")
     for t, ok in room_checks(d):
         fail |= not ok; print(f"  {'OK  ' if ok else 'FAIL'} {t}")
