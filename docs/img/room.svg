@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 696 648" font-family="Helvetica,Arial,sans-serif" font-size="16" fill="#222" role="img" aria-label="Plan of the reference room">
+<rect width="696" height="648" fill="#fff"/><rect x="60" y="60" width="576" height="528" fill="#fbfaf7" stroke="#222" stroke-width="8"/>
+<rect x="308" y="60" width="176" height="144" fill="#e3f0e4" stroke="#4d8a55" stroke-dasharray="6 5"/>
+<text x="396.0" y="132.0" text-anchor="middle" fill="#2d6035">Keep clear</text>
+<rect x="60" y="256" width="244" height="332" fill="#dfe5ee" stroke="#4a5a74" stroke-width="2"/>
+<text x="182.0" y="427.0" text-anchor="middle">Full bed</text>
+<rect x="304" y="524" width="72" height="64" fill="#dfe5ee" stroke="#4a5a74" stroke-width="2"/>
+<text x="340.0" y="552.0" text-anchor="middle">Night-</text>
+<text x="340.0" y="570.0" text-anchor="middle">stand</text>
+<rect x="60" y="60" width="168" height="80" fill="#dfe5ee" stroke="#4a5a74" stroke-width="2"/>
+<text x="144.0" y="105.0" text-anchor="middle">Desk</text>
+<rect x="228" y="60" width="76" height="80" fill="#dfe5ee" stroke="#4a5a74" stroke-width="2"/>
+<text x="266.0" y="105.0" text-anchor="middle">Fridge</text>
+<rect x="556" y="192" width="80" height="252" fill="#dfe5ee" stroke="#4a5a74" stroke-width="2"/>
+<text x="596.0" y="323.0" text-anchor="middle" transform="rotate(-90 596.0 318.0)">Dresser</text>
+<rect x="556" y="64" width="80" height="124" fill="#dfe5ee" stroke="#4a5a74" stroke-width="2"/>
+<text x="596.0" y="131.0" text-anchor="middle" transform="rotate(-90 596.0 126.0)">Wardrobe</text>
+<line x1="308" x2="484" y1="60" y2="60" stroke="#5aa0d6" stroke-width="10"/><text x="396.0" y="44" text-anchor="middle">Escape window</text>
+<line x1="476" x2="604" y1="588" y2="588" stroke="#fff" stroke-width="10"/><path d="M604 588 V460 A128 128 0 0 0 476 588" fill="none" stroke="#a5562c" stroke-width="2"/><text x="540.0" y="616" text-anchor="middle">Door</text>
+<text x="252.0" y="616" text-anchor="middle">12 ft</text><text x="38" y="324.0" text-anchor="middle" transform="rotate(-90 38 324.0)">11 ft</text></svg>
